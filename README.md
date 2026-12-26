@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ondřej Kudlička
 
-<!--
-**OKIUDLLA/OKIUDLLA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Jsem z Brna, pracuju jako kuchař a ve volném čase stavím s Claude Code aplikace, weby a skilly. Hledám práci, kde můžu AI používat každý den.
 
-Here are some ideas to get you started:
+**[Portfolio s videi](https://okiudlla.github.io/Portfolio/ondrej-kudlicka/)** · [LinkedIn](https://www.linkedin.com/in/ondrakudlicka) · o.kudlicka@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Co si tu můžete vyzkoušet
+
+| Projekt | Co to je |
+|---|---|
+| [KanálOS](https://github.com/OKIUDLLA/kanalos) | 15 českých skillů pro Claude, instaluje se jako plugin |
+| [Kostky](https://okiudlla.github.io/kostky/) | počítadlo skóre do telefonu, které hlídá pravidla |
+| [Filmotéka](https://okiudlla.github.io/animovana-filmoteka/) | katalog animovaných filmů s českým dabingem |
+
+## Jak pracuju s AI
+
+Kód píše Claude Code. Já zadávám, zkouším a rozhoduju, co zůstane. Nejsem programátor.
